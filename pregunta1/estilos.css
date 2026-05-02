@@ -1,0 +1,70 @@
+header{
+    background-color: #00439c;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.otro {
+    color: white;
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.derecha{
+    justify-content: right;
+    border-radius: 24px;
+    background-color: #3781e2;
+    
+}
+
+body main section div{
+    background-image: url(img/banner_principal.jpeg);
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+tr{
+    margin: 0;
+    padding: 0;
+}
+
+.BANNER{
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+main{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+table tr th img{
+    margin: 0;
+    padding: 0;
+    display: flexbox;
+    width: 50%;
+    border-radius: 10px;
+    
+}
+
+table tr th img{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    width: 50%;
+}
+
+.blanco {
+    background-color: white;
+    color: #00439c;
+    border-radius: 24px;
+    margin: 0;
+    padding: 0;
+}
+
+
+.imagenes{
+    width: 5px;
+}
